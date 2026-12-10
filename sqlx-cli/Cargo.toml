@@ -4,11 +4,10 @@ version.workspace = true
 description = "Command-line utility for SQLx, the Rust SQL toolkit."
 edition = "2021"
 readme = "README.md"
-homepage = "https://github.com/launchbadge/sqlx"
-repository = "https://github.com/launchbadge/sqlx"
+homepage = "https://github.com/RetroPeter/James-sqlx"
+repository = "https://github.com/RetroPeter/James-sqlx"
 keywords = ["database", "postgres", "database-management", "migration"]
 categories = ["database", "command-line-utilities"]
-license = "MIT OR Apache-2.0"
 default-run = "sqlx"
 authors = [
     "Jesper Axelsson <jesperaxe@gmail.com>",

@@ -3,7 +3,6 @@ name = "sqlx-mysql"
 documentation = "https://docs.rs/sqlx"
 description = "MySQL driver implementation for SQLx. Not for direct use; see the `sqlx` crate for details."
 version.workspace = true
-license.workspace = true
 edition.workspace = true
 authors.workspace = true
 repository.workspace = true

@@ -24,9 +24,8 @@ members = [
 
 [workspace.package]
 version = "0.8.6"
-license = "MIT OR Apache-2.0"
 edition = "2021"
-repository = "https://github.com/launchbadge/sqlx"
+repository = "https://github.com/RetroPeter/James-sqlx"
 keywords = ["database", "async", "postgres", "mysql", "sqlite"]
 categories = ["database", "asynchronous"]
 authors = [
@@ -44,7 +43,6 @@ readme = "README.md"
 documentation = "https://docs.rs/sqlx"
 description = "🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite."
 version.workspace = true
-license.workspace = true
 edition.workspace = true
 authors.workspace = true
 repository.workspace = true
